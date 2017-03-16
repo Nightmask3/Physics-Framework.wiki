@@ -1,0 +1,1 @@
+![Seen above, Two cubes colliding, with the Minkowski difference being rendered and contact points + penetration normal from collision detection, also seen are some UI widgets made in ImGui to change object properties and debug settings etc.](https://s29.postimg.org/y40sescpz/Capture.png)
